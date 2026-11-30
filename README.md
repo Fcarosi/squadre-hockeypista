@@ -2,7 +2,7 @@
 
 Mappa e lista delle squadre giovanili di hockey pista (U11–U19) con distanze, classifiche e contatti, per scegliere chi invitare ai tornei.
 
-Pagina: `[index.html](https://fcarosi.github.io/squadre-hockeypista/)`, pubblicata con GitHub Pages.
+Pagina: `[(https://fcarosi.github.io/squadre-hockeypista/)]`, pubblicata con GitHub Pages.
 
 ## Aggiornamento dei dati
 
